@@ -1,0 +1,1460 @@
+[
+    {
+        "message_id": "CONT-005-MSG-000",
+        "container_id": "CONT-005",
+        "temperature": 3.93,
+        "event_time": "2026-12-12T22:54:51.522132+00:00",
+        "arrival_time": "2026-12-12T22:54:58.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-001-MSG-001",
+        "container_id": "CONT-001",
+        "temperature": 3.34,
+        "event_time": "2026-12-12T22:55:01.522132+00:00",
+        "arrival_time": "2026-12-12T22:55:01.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-003-MSG-000",
+        "container_id": "CONT-003",
+        "temperature": 4.28,
+        "event_time": "2026-12-12T22:54:51.522132+00:00",
+        "arrival_time": "2026-12-12T22:55:06.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-002-MSG-001",
+        "container_id": "CONT-002",
+        "temperature": 3.23,
+        "event_time": "2026-12-12T22:55:01.522132+00:00",
+        "arrival_time": "2026-12-12T22:55:08.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-001-MSG-000",
+        "container_id": "CONT-001",
+        "temperature": 3.79,
+        "event_time": "2026-12-12T22:54:51.522132+00:00",
+        "arrival_time": "2026-12-12T22:55:10.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-003-MSG-001",
+        "container_id": "CONT-003",
+        "temperature": 4.92,
+        "event_time": "2026-12-12T22:55:01.522132+00:00",
+        "arrival_time": "2026-12-12T22:55:10.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-005-MSG-001",
+        "container_id": "CONT-005",
+        "temperature": 5.61,
+        "event_time": "2026-12-12T22:55:01.522132+00:00",
+        "arrival_time": "2026-12-12T22:55:11.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-002-MSG-000",
+        "container_id": "CONT-002",
+        "temperature": 4.59,
+        "event_time": "2026-12-12T22:54:51.522132+00:00",
+        "arrival_time": "2026-12-12T22:55:13.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-004-MSG-002",
+        "container_id": "CONT-004",
+        "temperature": 4.16,
+        "event_time": "2026-12-12T22:55:11.522132+00:00",
+        "arrival_time": "2026-12-12T22:55:13.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-001-MSG-002",
+        "container_id": "CONT-001",
+        "temperature": 5.18,
+        "event_time": "2026-12-12T22:55:11.522132+00:00",
+        "arrival_time": "2026-12-12T22:55:14.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-004-MSG-000",
+        "container_id": "CONT-004",
+        "temperature": 3.85,
+        "event_time": "2026-12-12T22:54:51.522132+00:00",
+        "arrival_time": "2026-12-12T22:55:14.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-005-MSG-002",
+        "container_id": "CONT-005",
+        "temperature": 4.0,
+        "event_time": "2026-12-12T22:55:11.522132+00:00",
+        "arrival_time": "2026-12-12T22:55:19.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-004-MSG-001",
+        "container_id": "CONT-004",
+        "temperature": 5.94,
+        "event_time": "2026-12-12T22:55:01.522132+00:00",
+        "arrival_time": "2026-12-12T22:55:21.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-005-MSG-002",
+        "container_id": "CONT-005",
+        "temperature": 4.0,
+        "event_time": "2026-12-12T22:55:11.522132+00:00",
+        "arrival_time": "2026-12-12T22:55:24.522132+00:00",
+        "is_duplicate": true,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-002-MSG-003",
+        "container_id": "CONT-002",
+        "temperature": 5.66,
+        "event_time": "2026-12-12T22:55:21.522132+00:00",
+        "arrival_time": "2026-12-12T22:55:29.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-002-MSG-002",
+        "container_id": "CONT-002",
+        "temperature": 5.6,
+        "event_time": "2026-12-12T22:55:11.522132+00:00",
+        "arrival_time": "2026-12-12T22:55:30.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-004-MSG-003",
+        "container_id": "CONT-004",
+        "temperature": 5.36,
+        "event_time": "2026-12-12T22:55:21.522132+00:00",
+        "arrival_time": "2026-12-12T22:55:30.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-003-MSG-002",
+        "container_id": "CONT-003",
+        "temperature": 4.22,
+        "event_time": "2026-12-12T22:55:11.522132+00:00",
+        "arrival_time": "2026-12-12T22:55:32.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-003-MSG-004",
+        "container_id": "CONT-003",
+        "temperature": 4.71,
+        "event_time": "2026-12-12T22:55:31.522132+00:00",
+        "arrival_time": "2026-12-12T22:55:32.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-005-MSG-003",
+        "container_id": "CONT-005",
+        "temperature": 4.61,
+        "event_time": "2026-12-12T22:55:21.522132+00:00",
+        "arrival_time": "2026-12-12T22:55:38.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-003-MSG-003",
+        "container_id": "CONT-003",
+        "temperature": 5.1,
+        "event_time": "2026-12-12T22:55:21.522132+00:00",
+        "arrival_time": "2026-12-12T22:55:39.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-001-MSG-003",
+        "container_id": "CONT-001",
+        "temperature": 3.54,
+        "event_time": "2026-12-12T22:55:21.522132+00:00",
+        "arrival_time": "2026-12-12T22:55:40.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-001-MSG-005",
+        "container_id": "CONT-001",
+        "temperature": 5.71,
+        "event_time": "2026-12-12T22:55:41.522132+00:00",
+        "arrival_time": "2026-12-12T22:55:44.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-004-MSG-004",
+        "container_id": "CONT-004",
+        "temperature": 5.8,
+        "event_time": "2026-12-12T22:55:31.522132+00:00",
+        "arrival_time": "2026-12-12T22:55:47.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-002-MSG-005",
+        "container_id": "CONT-002",
+        "temperature": 4.13,
+        "event_time": "2026-12-12T22:55:41.522132+00:00",
+        "arrival_time": "2026-12-12T22:55:49.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-004-MSG-005",
+        "container_id": "CONT-004",
+        "temperature": 5.37,
+        "event_time": "2026-12-12T22:55:41.522132+00:00",
+        "arrival_time": "2026-12-12T22:55:49.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-003-MSG-005",
+        "container_id": "CONT-003",
+        "temperature": 4.02,
+        "event_time": "2026-12-12T22:55:41.522132+00:00",
+        "arrival_time": "2026-12-12T22:55:50.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-005-MSG-004",
+        "container_id": "CONT-005",
+        "temperature": 4.39,
+        "event_time": "2026-12-12T22:55:31.522132+00:00",
+        "arrival_time": "2026-12-12T22:55:53.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-002-MSG-004",
+        "container_id": "CONT-002",
+        "temperature": 4.9,
+        "event_time": "2026-12-12T22:55:31.522132+00:00",
+        "arrival_time": "2026-12-12T22:55:55.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-005-MSG-005",
+        "container_id": "CONT-005",
+        "temperature": 4.57,
+        "event_time": "2026-12-12T22:55:41.522132+00:00",
+        "arrival_time": "2026-12-12T22:55:55.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-001-MSG-004",
+        "container_id": "CONT-001",
+        "temperature": 3.8,
+        "event_time": "2026-12-12T22:55:31.522132+00:00",
+        "arrival_time": "2026-12-12T22:55:56.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-004-MSG-004",
+        "container_id": "CONT-004",
+        "temperature": 5.8,
+        "event_time": "2026-12-12T22:55:31.522132+00:00",
+        "arrival_time": "2026-12-12T22:55:56.522132+00:00",
+        "is_duplicate": true,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-002-MSG-006",
+        "container_id": "CONT-002",
+        "temperature": 5.45,
+        "event_time": "2026-12-12T22:55:51.522132+00:00",
+        "arrival_time": "2026-12-12T22:55:59.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-003-MSG-006",
+        "container_id": "CONT-003",
+        "temperature": 5.92,
+        "event_time": "2026-12-12T22:55:51.522132+00:00",
+        "arrival_time": "2026-12-12T22:56:05.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-003-MSG-007",
+        "container_id": "CONT-003",
+        "temperature": 4.93,
+        "event_time": "2026-12-12T22:56:01.522132+00:00",
+        "arrival_time": "2026-12-12T22:56:05.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-002-MSG-007",
+        "container_id": "CONT-002",
+        "temperature": 4.18,
+        "event_time": "2026-12-12T22:56:01.522132+00:00",
+        "arrival_time": "2026-12-12T22:56:11.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-005-MSG-006",
+        "container_id": "CONT-005",
+        "temperature": 3.74,
+        "event_time": "2026-12-12T22:55:51.522132+00:00",
+        "arrival_time": "2026-12-12T22:56:12.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-004-MSG-006",
+        "container_id": "CONT-004",
+        "temperature": 4.51,
+        "event_time": "2026-12-12T22:55:51.522132+00:00",
+        "arrival_time": "2026-12-12T22:56:15.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-001-MSG-006",
+        "container_id": "CONT-001",
+        "temperature": 3.26,
+        "event_time": "2026-12-12T22:55:51.522132+00:00",
+        "arrival_time": "2026-12-12T22:56:16.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-001-MSG-007",
+        "container_id": "CONT-001",
+        "temperature": 4.22,
+        "event_time": "2026-12-12T22:56:01.522132+00:00",
+        "arrival_time": "2026-12-12T22:56:16.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-004-MSG-007",
+        "container_id": "CONT-004",
+        "temperature": 3.75,
+        "event_time": "2026-12-12T22:56:01.522132+00:00",
+        "arrival_time": "2026-12-12T22:56:19.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-004-MSG-008",
+        "container_id": "CONT-004",
+        "temperature": 4.76,
+        "event_time": "2026-12-12T22:56:11.522132+00:00",
+        "arrival_time": "2026-12-12T22:56:19.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-002-MSG-008",
+        "container_id": "CONT-002",
+        "temperature": 4.49,
+        "event_time": "2026-12-12T22:56:11.522132+00:00",
+        "arrival_time": "2026-12-12T22:56:20.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-002-MSG-007",
+        "container_id": "CONT-002",
+        "temperature": 4.18,
+        "event_time": "2026-12-12T22:56:01.522132+00:00",
+        "arrival_time": "2026-12-12T22:56:21.522132+00:00",
+        "is_duplicate": true,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-005-MSG-007",
+        "container_id": "CONT-005",
+        "temperature": 5.9,
+        "event_time": "2026-12-12T22:56:01.522132+00:00",
+        "arrival_time": "2026-12-12T22:56:25.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-005-MSG-008",
+        "container_id": "CONT-005",
+        "temperature": 3.2,
+        "event_time": "2026-12-12T22:56:11.522132+00:00",
+        "arrival_time": "2026-12-12T22:56:26.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-002-MSG-009",
+        "container_id": "CONT-002",
+        "temperature": 3.24,
+        "event_time": "2026-12-12T22:56:21.522132+00:00",
+        "arrival_time": "2026-12-12T22:56:27.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-004-MSG-008",
+        "container_id": "CONT-004",
+        "temperature": 4.76,
+        "event_time": "2026-12-12T22:56:11.522132+00:00",
+        "arrival_time": "2026-12-12T22:56:27.522132+00:00",
+        "is_duplicate": true,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-001-MSG-008",
+        "container_id": "CONT-001",
+        "temperature": 3.41,
+        "event_time": "2026-12-12T22:56:11.522132+00:00",
+        "arrival_time": "2026-12-12T22:56:28.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-002-MSG-008",
+        "container_id": "CONT-002",
+        "temperature": 4.49,
+        "event_time": "2026-12-12T22:56:11.522132+00:00",
+        "arrival_time": "2026-12-12T22:56:28.522132+00:00",
+        "is_duplicate": true,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-003-MSG-008",
+        "container_id": "CONT-003",
+        "temperature": 5.8,
+        "event_time": "2026-12-12T22:56:11.522132+00:00",
+        "arrival_time": "2026-12-12T22:56:29.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-005-MSG-009",
+        "container_id": "CONT-005",
+        "temperature": 4.55,
+        "event_time": "2026-12-12T22:56:21.522132+00:00",
+        "arrival_time": "2026-12-12T22:56:30.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-004-MSG-007",
+        "container_id": "CONT-004",
+        "temperature": 3.75,
+        "event_time": "2026-12-12T22:56:01.522132+00:00",
+        "arrival_time": "2026-12-12T22:56:32.522132+00:00",
+        "is_duplicate": true,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-005-MSG-010",
+        "container_id": "CONT-005",
+        "temperature": 4.2,
+        "event_time": "2026-12-12T22:56:31.522132+00:00",
+        "arrival_time": "2026-12-12T22:56:39.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-003-MSG-010",
+        "container_id": "CONT-003",
+        "temperature": 10.95,
+        "event_time": "2026-12-12T22:56:31.522132+00:00",
+        "arrival_time": "2026-12-12T22:56:43.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": true
+    },
+    {
+        "message_id": "CONT-001-MSG-009",
+        "container_id": "CONT-001",
+        "temperature": 5.46,
+        "event_time": "2026-12-12T22:56:21.522132+00:00",
+        "arrival_time": "2026-12-12T22:56:44.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-003-MSG-009",
+        "container_id": "CONT-003",
+        "temperature": 5.61,
+        "event_time": "2026-12-12T22:56:21.522132+00:00",
+        "arrival_time": "2026-12-12T22:56:44.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-004-MSG-009",
+        "container_id": "CONT-004",
+        "temperature": 5.78,
+        "event_time": "2026-12-12T22:56:21.522132+00:00",
+        "arrival_time": "2026-12-12T22:56:45.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-001-MSG-010",
+        "container_id": "CONT-001",
+        "temperature": 5.68,
+        "event_time": "2026-12-12T22:56:31.522132+00:00",
+        "arrival_time": "2026-12-12T22:56:46.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-002-MSG-010",
+        "container_id": "CONT-002",
+        "temperature": 3.66,
+        "event_time": "2026-12-12T22:56:31.522132+00:00",
+        "arrival_time": "2026-12-12T22:56:47.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-004-MSG-010",
+        "container_id": "CONT-004",
+        "temperature": 5.55,
+        "event_time": "2026-12-12T22:56:31.522132+00:00",
+        "arrival_time": "2026-12-12T22:56:49.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-003-MSG-009",
+        "container_id": "CONT-003",
+        "temperature": 5.61,
+        "event_time": "2026-12-12T22:56:21.522132+00:00",
+        "arrival_time": "2026-12-12T22:56:51.522132+00:00",
+        "is_duplicate": true,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-001-MSG-011",
+        "container_id": "CONT-001",
+        "temperature": 5.42,
+        "event_time": "2026-12-12T22:56:41.522132+00:00",
+        "arrival_time": "2026-12-12T22:56:55.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-003-MSG-011",
+        "container_id": "CONT-003",
+        "temperature": 10.56,
+        "event_time": "2026-12-12T22:56:41.522132+00:00",
+        "arrival_time": "2026-12-12T22:56:55.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": true
+    },
+    {
+        "message_id": "CONT-004-MSG-011",
+        "container_id": "CONT-004",
+        "temperature": 5.59,
+        "event_time": "2026-12-12T22:56:41.522132+00:00",
+        "arrival_time": "2026-12-12T22:56:57.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-005-MSG-012",
+        "container_id": "CONT-005",
+        "temperature": 3.01,
+        "event_time": "2026-12-12T22:56:51.522132+00:00",
+        "arrival_time": "2026-12-12T22:56:57.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-001-MSG-012",
+        "container_id": "CONT-001",
+        "temperature": 5.79,
+        "event_time": "2026-12-12T22:56:51.522132+00:00",
+        "arrival_time": "2026-12-12T22:56:58.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-003-MSG-012",
+        "container_id": "CONT-003",
+        "temperature": 10.02,
+        "event_time": "2026-12-12T22:56:51.522132+00:00",
+        "arrival_time": "2026-12-12T22:56:58.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": true
+    },
+    {
+        "message_id": "CONT-002-MSG-011",
+        "container_id": "CONT-002",
+        "temperature": 3.61,
+        "event_time": "2026-12-12T22:56:41.522132+00:00",
+        "arrival_time": "2026-12-12T22:56:59.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-004-MSG-012",
+        "container_id": "CONT-004",
+        "temperature": 4.34,
+        "event_time": "2026-12-12T22:56:51.522132+00:00",
+        "arrival_time": "2026-12-12T22:57:01.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-002-MSG-012",
+        "container_id": "CONT-002",
+        "temperature": 3.39,
+        "event_time": "2026-12-12T22:56:51.522132+00:00",
+        "arrival_time": "2026-12-12T22:57:05.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-003-MSG-011",
+        "container_id": "CONT-003",
+        "temperature": 10.56,
+        "event_time": "2026-12-12T22:56:41.522132+00:00",
+        "arrival_time": "2026-12-12T22:57:06.522132+00:00",
+        "is_duplicate": true,
+        "is_over_threshold": true
+    },
+    {
+        "message_id": "CONT-005-MSG-011",
+        "container_id": "CONT-005",
+        "temperature": 4.68,
+        "event_time": "2026-12-12T22:56:41.522132+00:00",
+        "arrival_time": "2026-12-12T22:57:06.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-004-MSG-014",
+        "container_id": "CONT-004",
+        "temperature": 5.33,
+        "event_time": "2026-12-12T22:57:11.522132+00:00",
+        "arrival_time": "2026-12-12T22:57:11.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-001-MSG-013",
+        "container_id": "CONT-001",
+        "temperature": 4.52,
+        "event_time": "2026-12-12T22:57:01.522132+00:00",
+        "arrival_time": "2026-12-12T22:57:13.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-003-MSG-013",
+        "container_id": "CONT-003",
+        "temperature": 10.52,
+        "event_time": "2026-12-12T22:57:01.522132+00:00",
+        "arrival_time": "2026-12-12T22:57:17.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": true
+    },
+    {
+        "message_id": "CONT-002-MSG-013",
+        "container_id": "CONT-002",
+        "temperature": 3.18,
+        "event_time": "2026-12-12T22:57:01.522132+00:00",
+        "arrival_time": "2026-12-12T22:57:19.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-005-MSG-014",
+        "container_id": "CONT-005",
+        "temperature": 4.38,
+        "event_time": "2026-12-12T22:57:11.522132+00:00",
+        "arrival_time": "2026-12-12T22:57:19.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-004-MSG-013",
+        "container_id": "CONT-004",
+        "temperature": 4.76,
+        "event_time": "2026-12-12T22:57:01.522132+00:00",
+        "arrival_time": "2026-12-12T22:57:22.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-005-MSG-013",
+        "container_id": "CONT-005",
+        "temperature": 4.3,
+        "event_time": "2026-12-12T22:57:01.522132+00:00",
+        "arrival_time": "2026-12-12T22:57:22.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-003-MSG-014",
+        "container_id": "CONT-003",
+        "temperature": 9.55,
+        "event_time": "2026-12-12T22:57:11.522132+00:00",
+        "arrival_time": "2026-12-12T22:57:26.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": true
+    },
+    {
+        "message_id": "CONT-002-MSG-014",
+        "container_id": "CONT-002",
+        "temperature": 3.26,
+        "event_time": "2026-12-12T22:57:11.522132+00:00",
+        "arrival_time": "2026-12-12T22:57:28.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-003-MSG-015",
+        "container_id": "CONT-003",
+        "temperature": 10.12,
+        "event_time": "2026-12-12T22:57:21.522132+00:00",
+        "arrival_time": "2026-12-12T22:57:29.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": true
+    },
+    {
+        "message_id": "CONT-004-MSG-015",
+        "container_id": "CONT-004",
+        "temperature": 4.65,
+        "event_time": "2026-12-12T22:57:21.522132+00:00",
+        "arrival_time": "2026-12-12T22:57:31.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-002-MSG-015",
+        "container_id": "CONT-002",
+        "temperature": 4.44,
+        "event_time": "2026-12-12T22:57:21.522132+00:00",
+        "arrival_time": "2026-12-12T22:57:32.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-005-MSG-016",
+        "container_id": "CONT-005",
+        "temperature": 5.23,
+        "event_time": "2026-12-12T22:57:31.522132+00:00",
+        "arrival_time": "2026-12-12T22:57:32.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-001-MSG-014",
+        "container_id": "CONT-001",
+        "temperature": 5.14,
+        "event_time": "2026-12-12T22:57:11.522132+00:00",
+        "arrival_time": "2026-12-12T22:57:35.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-004-MSG-015",
+        "container_id": "CONT-004",
+        "temperature": 4.65,
+        "event_time": "2026-12-12T22:57:21.522132+00:00",
+        "arrival_time": "2026-12-12T22:57:39.522132+00:00",
+        "is_duplicate": true,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-005-MSG-015",
+        "container_id": "CONT-005",
+        "temperature": 5.21,
+        "event_time": "2026-12-12T22:57:21.522132+00:00",
+        "arrival_time": "2026-12-12T22:57:39.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-004-MSG-017",
+        "container_id": "CONT-004",
+        "temperature": 4.29,
+        "event_time": "2026-12-12T22:57:41.522132+00:00",
+        "arrival_time": "2026-12-12T22:57:42.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-001-MSG-015",
+        "container_id": "CONT-001",
+        "temperature": 5.09,
+        "event_time": "2026-12-12T22:57:21.522132+00:00",
+        "arrival_time": "2026-12-12T22:57:45.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-004-MSG-016",
+        "container_id": "CONT-004",
+        "temperature": 5.76,
+        "event_time": "2026-12-12T22:57:31.522132+00:00",
+        "arrival_time": "2026-12-12T22:57:46.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-002-MSG-016",
+        "container_id": "CONT-002",
+        "temperature": 5.9,
+        "event_time": "2026-12-12T22:57:31.522132+00:00",
+        "arrival_time": "2026-12-12T22:57:49.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-003-MSG-016",
+        "container_id": "CONT-003",
+        "temperature": 10.28,
+        "event_time": "2026-12-12T22:57:31.522132+00:00",
+        "arrival_time": "2026-12-12T22:57:49.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": true
+    },
+    {
+        "message_id": "CONT-005-MSG-017",
+        "container_id": "CONT-005",
+        "temperature": 3.09,
+        "event_time": "2026-12-12T22:57:41.522132+00:00",
+        "arrival_time": "2026-12-12T22:57:49.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-001-MSG-017",
+        "container_id": "CONT-001",
+        "temperature": 3.01,
+        "event_time": "2026-12-12T22:57:41.522132+00:00",
+        "arrival_time": "2026-12-12T22:57:50.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-005-MSG-018",
+        "container_id": "CONT-005",
+        "temperature": 4.62,
+        "event_time": "2026-12-12T22:57:51.522132+00:00",
+        "arrival_time": "2026-12-12T22:57:52.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-001-MSG-016",
+        "container_id": "CONT-001",
+        "temperature": 4.3,
+        "event_time": "2026-12-12T22:57:31.522132+00:00",
+        "arrival_time": "2026-12-12T22:57:55.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-003-MSG-016",
+        "container_id": "CONT-003",
+        "temperature": 10.28,
+        "event_time": "2026-12-12T22:57:31.522132+00:00",
+        "arrival_time": "2026-12-12T22:57:57.522132+00:00",
+        "is_duplicate": true,
+        "is_over_threshold": true
+    },
+    {
+        "message_id": "CONT-004-MSG-016",
+        "container_id": "CONT-004",
+        "temperature": 5.76,
+        "event_time": "2026-12-12T22:57:31.522132+00:00",
+        "arrival_time": "2026-12-12T22:57:57.522132+00:00",
+        "is_duplicate": true,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-004-MSG-018",
+        "container_id": "CONT-004",
+        "temperature": 5.43,
+        "event_time": "2026-12-12T22:57:51.522132+00:00",
+        "arrival_time": "2026-12-12T22:57:57.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-003-MSG-017",
+        "container_id": "CONT-003",
+        "temperature": 9.9,
+        "event_time": "2026-12-12T22:57:41.522132+00:00",
+        "arrival_time": "2026-12-12T22:57:59.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": true
+    },
+    {
+        "message_id": "CONT-005-MSG-019",
+        "container_id": "CONT-005",
+        "temperature": 5.07,
+        "event_time": "2026-12-12T22:58:01.522132+00:00",
+        "arrival_time": "2026-12-12T22:58:01.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-001-MSG-018",
+        "container_id": "CONT-001",
+        "temperature": 5.35,
+        "event_time": "2026-12-12T22:57:51.522132+00:00",
+        "arrival_time": "2026-12-12T22:58:02.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-002-MSG-017",
+        "container_id": "CONT-002",
+        "temperature": 4.56,
+        "event_time": "2026-12-12T22:57:41.522132+00:00",
+        "arrival_time": "2026-12-12T22:58:03.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-002-MSG-018",
+        "container_id": "CONT-002",
+        "temperature": 5.15,
+        "event_time": "2026-12-12T22:57:51.522132+00:00",
+        "arrival_time": "2026-12-12T22:58:05.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-003-MSG-018",
+        "container_id": "CONT-003",
+        "temperature": 9.72,
+        "event_time": "2026-12-12T22:57:51.522132+00:00",
+        "arrival_time": "2026-12-12T22:58:06.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": true
+    },
+    {
+        "message_id": "CONT-002-MSG-019",
+        "container_id": "CONT-002",
+        "temperature": 3.14,
+        "event_time": "2026-12-12T22:58:01.522132+00:00",
+        "arrival_time": "2026-12-12T22:58:09.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-004-MSG-019",
+        "container_id": "CONT-004",
+        "temperature": 5.1,
+        "event_time": "2026-12-12T22:58:01.522132+00:00",
+        "arrival_time": "2026-12-12T22:58:16.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-001-MSG-019",
+        "container_id": "CONT-001",
+        "temperature": 5.03,
+        "event_time": "2026-12-12T22:58:01.522132+00:00",
+        "arrival_time": "2026-12-12T22:58:20.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-002-MSG-021",
+        "container_id": "CONT-002",
+        "temperature": 5.01,
+        "event_time": "2026-12-12T22:58:21.522132+00:00",
+        "arrival_time": "2026-12-12T22:58:21.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-003-MSG-019",
+        "container_id": "CONT-003",
+        "temperature": 4.56,
+        "event_time": "2026-12-12T22:58:01.522132+00:00",
+        "arrival_time": "2026-12-12T22:58:22.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-004-MSG-020",
+        "container_id": "CONT-004",
+        "temperature": 4.28,
+        "event_time": "2026-12-12T22:58:11.522132+00:00",
+        "arrival_time": "2026-12-12T22:58:27.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-003-MSG-020",
+        "container_id": "CONT-003",
+        "temperature": 5.47,
+        "event_time": "2026-12-12T22:58:11.522132+00:00",
+        "arrival_time": "2026-12-12T22:58:31.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-001-MSG-020",
+        "container_id": "CONT-001",
+        "temperature": 5.87,
+        "event_time": "2026-12-12T22:58:11.522132+00:00",
+        "arrival_time": "2026-12-12T22:58:34.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-002-MSG-022",
+        "container_id": "CONT-002",
+        "temperature": 4.1,
+        "event_time": "2026-12-12T22:58:31.522132+00:00",
+        "arrival_time": "2026-12-12T22:58:35.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-003-MSG-021",
+        "container_id": "CONT-003",
+        "temperature": 4.77,
+        "event_time": "2026-12-12T22:58:21.522132+00:00",
+        "arrival_time": "2026-12-12T22:58:35.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-001-MSG-022",
+        "container_id": "CONT-001",
+        "temperature": 5.01,
+        "event_time": "2026-12-12T22:58:31.522132+00:00",
+        "arrival_time": "2026-12-12T22:58:36.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-002-MSG-020",
+        "container_id": "CONT-002",
+        "temperature": 3.88,
+        "event_time": "2026-12-12T22:58:11.522132+00:00",
+        "arrival_time": "2026-12-12T22:58:36.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-005-MSG-020",
+        "container_id": "CONT-005",
+        "temperature": 5.38,
+        "event_time": "2026-12-12T22:58:11.522132+00:00",
+        "arrival_time": "2026-12-12T22:58:36.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-001-MSG-021",
+        "container_id": "CONT-001",
+        "temperature": 5.64,
+        "event_time": "2026-12-12T22:58:21.522132+00:00",
+        "arrival_time": "2026-12-12T22:58:44.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-005-MSG-021",
+        "container_id": "CONT-005",
+        "temperature": 5.87,
+        "event_time": "2026-12-12T22:58:21.522132+00:00",
+        "arrival_time": "2026-12-12T22:58:44.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-004-MSG-021",
+        "container_id": "CONT-004",
+        "temperature": 4.7,
+        "event_time": "2026-12-12T22:58:21.522132+00:00",
+        "arrival_time": "2026-12-12T22:58:46.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-004-MSG-022",
+        "container_id": "CONT-004",
+        "temperature": 5.73,
+        "event_time": "2026-12-12T22:58:31.522132+00:00",
+        "arrival_time": "2026-12-12T22:58:47.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-005-MSG-022",
+        "container_id": "CONT-005",
+        "temperature": 3.02,
+        "event_time": "2026-12-12T22:58:31.522132+00:00",
+        "arrival_time": "2026-12-12T22:58:50.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-002-MSG-023",
+        "container_id": "CONT-002",
+        "temperature": 3.34,
+        "event_time": "2026-12-12T22:58:41.522132+00:00",
+        "arrival_time": "2026-12-12T22:58:51.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-003-MSG-024",
+        "container_id": "CONT-003",
+        "temperature": 4.37,
+        "event_time": "2026-12-12T22:58:51.522132+00:00",
+        "arrival_time": "2026-12-12T22:58:51.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-003-MSG-022",
+        "container_id": "CONT-003",
+        "temperature": 5.45,
+        "event_time": "2026-12-12T22:58:31.522132+00:00",
+        "arrival_time": "2026-12-12T22:58:54.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-004-MSG-023",
+        "container_id": "CONT-004",
+        "temperature": 4.61,
+        "event_time": "2026-12-12T22:58:41.522132+00:00",
+        "arrival_time": "2026-12-12T22:58:57.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-003-MSG-023",
+        "container_id": "CONT-003",
+        "temperature": 3.93,
+        "event_time": "2026-12-12T22:58:41.522132+00:00",
+        "arrival_time": "2026-12-12T22:59:00.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-001-MSG-023",
+        "container_id": "CONT-001",
+        "temperature": 5.3,
+        "event_time": "2026-12-12T22:58:41.522132+00:00",
+        "arrival_time": "2026-12-12T22:59:01.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-005-MSG-025",
+        "container_id": "CONT-005",
+        "temperature": 4.34,
+        "event_time": "2026-12-12T22:59:01.522132+00:00",
+        "arrival_time": "2026-12-12T22:59:01.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-004-MSG-025",
+        "container_id": "CONT-004",
+        "temperature": 5.56,
+        "event_time": "2026-12-12T22:59:01.522132+00:00",
+        "arrival_time": "2026-12-12T22:59:02.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-005-MSG-023",
+        "container_id": "CONT-005",
+        "temperature": 5.31,
+        "event_time": "2026-12-12T22:58:41.522132+00:00",
+        "arrival_time": "2026-12-12T22:59:04.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-005-MSG-024",
+        "container_id": "CONT-005",
+        "temperature": 3.23,
+        "event_time": "2026-12-12T22:58:51.522132+00:00",
+        "arrival_time": "2026-12-12T22:59:05.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-001-MSG-024",
+        "container_id": "CONT-001",
+        "temperature": 4.11,
+        "event_time": "2026-12-12T22:58:51.522132+00:00",
+        "arrival_time": "2026-12-12T22:59:06.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-002-MSG-024",
+        "container_id": "CONT-002",
+        "temperature": 4.35,
+        "event_time": "2026-12-12T22:58:51.522132+00:00",
+        "arrival_time": "2026-12-12T22:59:07.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-001-MSG-025",
+        "container_id": "CONT-001",
+        "temperature": 3.71,
+        "event_time": "2026-12-12T22:59:01.522132+00:00",
+        "arrival_time": "2026-12-12T22:59:12.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-004-MSG-024",
+        "container_id": "CONT-004",
+        "temperature": 3.96,
+        "event_time": "2026-12-12T22:58:51.522132+00:00",
+        "arrival_time": "2026-12-12T22:59:12.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-003-MSG-026",
+        "container_id": "CONT-003",
+        "temperature": 3.06,
+        "event_time": "2026-12-12T22:59:11.522132+00:00",
+        "arrival_time": "2026-12-12T22:59:13.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-005-MSG-026",
+        "container_id": "CONT-005",
+        "temperature": 4.78,
+        "event_time": "2026-12-12T22:59:11.522132+00:00",
+        "arrival_time": "2026-12-12T22:59:14.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-003-MSG-025",
+        "container_id": "CONT-003",
+        "temperature": 5.35,
+        "event_time": "2026-12-12T22:59:01.522132+00:00",
+        "arrival_time": "2026-12-12T22:59:17.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-004-MSG-026",
+        "container_id": "CONT-004",
+        "temperature": 4.18,
+        "event_time": "2026-12-12T22:59:11.522132+00:00",
+        "arrival_time": "2026-12-12T22:59:19.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-001-MSG-026",
+        "container_id": "CONT-001",
+        "temperature": 5.51,
+        "event_time": "2026-12-12T22:59:11.522132+00:00",
+        "arrival_time": "2026-12-12T22:59:23.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-002-MSG-026",
+        "container_id": "CONT-002",
+        "temperature": 5.89,
+        "event_time": "2026-12-12T22:59:11.522132+00:00",
+        "arrival_time": "2026-12-12T22:59:24.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-002-MSG-025",
+        "container_id": "CONT-002",
+        "temperature": 5.88,
+        "event_time": "2026-12-12T22:59:01.522132+00:00",
+        "arrival_time": "2026-12-12T22:59:26.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-001-MSG-027",
+        "container_id": "CONT-001",
+        "temperature": 3.09,
+        "event_time": "2026-12-12T22:59:21.522132+00:00",
+        "arrival_time": "2026-12-12T22:59:30.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-005-MSG-027",
+        "container_id": "CONT-005",
+        "temperature": 4.74,
+        "event_time": "2026-12-12T22:59:21.522132+00:00",
+        "arrival_time": "2026-12-12T22:59:32.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-003-MSG-027",
+        "container_id": "CONT-003",
+        "temperature": 4.65,
+        "event_time": "2026-12-12T22:59:21.522132+00:00",
+        "arrival_time": "2026-12-12T22:59:38.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-004-MSG-029",
+        "container_id": "CONT-004",
+        "temperature": 5.42,
+        "event_time": "2026-12-12T22:59:41.522132+00:00",
+        "arrival_time": "2026-12-12T22:59:41.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-001-MSG-029",
+        "container_id": "CONT-001",
+        "temperature": 5.35,
+        "event_time": "2026-12-12T22:59:41.522132+00:00",
+        "arrival_time": "2026-12-12T22:59:42.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-001-MSG-028",
+        "container_id": "CONT-001",
+        "temperature": 5.33,
+        "event_time": "2026-12-12T22:59:31.522132+00:00",
+        "arrival_time": "2026-12-12T22:59:43.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-004-MSG-027",
+        "container_id": "CONT-004",
+        "temperature": 3.8,
+        "event_time": "2026-12-12T22:59:21.522132+00:00",
+        "arrival_time": "2026-12-12T22:59:43.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-002-MSG-027",
+        "container_id": "CONT-002",
+        "temperature": 4.07,
+        "event_time": "2026-12-12T22:59:21.522132+00:00",
+        "arrival_time": "2026-12-12T22:59:46.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-005-MSG-028",
+        "container_id": "CONT-005",
+        "temperature": 3.29,
+        "event_time": "2026-12-12T22:59:31.522132+00:00",
+        "arrival_time": "2026-12-12T22:59:47.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-002-MSG-029",
+        "container_id": "CONT-002",
+        "temperature": 5.24,
+        "event_time": "2026-12-12T22:59:41.522132+00:00",
+        "arrival_time": "2026-12-12T22:59:48.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-003-MSG-028",
+        "container_id": "CONT-003",
+        "temperature": 3.96,
+        "event_time": "2026-12-12T22:59:31.522132+00:00",
+        "arrival_time": "2026-12-12T22:59:50.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-002-MSG-028",
+        "container_id": "CONT-002",
+        "temperature": 5.87,
+        "event_time": "2026-12-12T22:59:31.522132+00:00",
+        "arrival_time": "2026-12-12T22:59:53.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-004-MSG-028",
+        "container_id": "CONT-004",
+        "temperature": 5.29,
+        "event_time": "2026-12-12T22:59:31.522132+00:00",
+        "arrival_time": "2026-12-12T22:59:54.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-005-MSG-029",
+        "container_id": "CONT-005",
+        "temperature": 5.3,
+        "event_time": "2026-12-12T22:59:41.522132+00:00",
+        "arrival_time": "2026-12-12T23:00:01.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-003-MSG-029",
+        "container_id": "CONT-003",
+        "temperature": 5.49,
+        "event_time": "2026-12-12T22:59:41.522132+00:00",
+        "arrival_time": "2026-12-12T23:00:03.522132+00:00",
+        "is_duplicate": false,
+        "is_over_threshold": false
+    },
+    {
+        "message_id": "CONT-003-MSG-029",
+        "container_id": "CONT-003",
+        "temperature": 5.49,
+        "event_time": "2026-12-12T22:59:41.522132+00:00",
+        "arrival_time": "2026-12-12T23:00:18.522132+00:00",
+        "is_duplicate": true,
+        "is_over_threshold": false
+    }
+]
